@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Heleenski Foundation - Navigating the Future</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#C75D3B",
+              secondary: "#134E4A", // Deep Teal
+              "background-light": "#F5F5F0", // Stone
+              "background-dark": "#1A1A1A",
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#2C2C2C",
+              "text-light": "#333333",
+              "text-dark": "#E0E0E0",
+              "text-muted-light": "#6B7280",
+              "text-muted-dark": "#9CA3AF",
+              "border-light": "#E5E7EB",
+              "border-dark": "#4B5563",
+              "accent-light": "#FDE68A",
+              "accent-dark": "#B45309",
+              "accent-gold": "#FBBF24" // Golden Amber
+            },
+            fontFamily: {
+              display: ["Playfair Display", "serif"],
+              body: ["Roboto", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "1rem",
+            },
+            animation: {
+                'noise': 'noise 8s steps(10) infinite',
+                'blob': 'blob 7s infinite',
+            },
+            keyframes: {
+                noise: {
+                    '0%, 100%': { transform: 'translate(0, 0)' },
+                    '10%': { transform: 'translate(-5%, -5%)' },
+                    '20%': { transform: 'translate(-10%, 5%)' },
+                    '30%': { transform: 'translate(5%, -10%)' },
+                    '40%': { transform: 'translate(-5%, 15%)' },
+                    '50%': { transform: 'translate(-10%, 5%)' },
+                    '60%': { transform: 'translate(15%, 0)' },
+                    '70%': { transform: 'translate(0, 10%)' },
+                    '80%': { transform: 'translate(-15%, 0)' },
+                    '90%': { transform: 'translate(10%, 5%)' },
+                },
+                blob: {
+                    '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                    '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                    '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                    '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                }
+            }
+          },
+        },
+      };
+    </script>
+
+    <!-- Global Styles & Custom Utilities -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Organic Motion Easings */
+        .ease-out-spring {
+            transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .ease-organic {
+            transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Material Icons */
+        .material-icons {
+          font-family: 'Material Icons';
+          font-weight: normal;
+          font-style: normal;
+          font-size: 24px;
+          line-height: 1;
+          letter-spacing: normal;
+          text-transform: none;
+          display: inline-block;
+          white-space: nowrap;
+          word-wrap: normal;
+          direction: ltr;
+          -webkit-font-feature-settings: 'liga';
+          -webkit-font-smoothing: antialiased;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FFFBF5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C75D3B;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B45309;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="font-body bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark overflow-x-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
